@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xinyu (Michael) Hu</title>
+<meta name="description" content="Xinyu (Michael) Hu. Robot learning for long-horizon, contact-rich manipulation. M.S. student at Carnegie Mellon University.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1c1b19; --muted: #6b675f; --rule: #e2ded5; --accent: #9a3324;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161513; --fg: #ebe8e1; --muted: #a09b90; --rule: #33302b; --accent: #e08a76; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 6px; font-weight: 600; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); margin: 0 0 22px; }
+  nav { font: 14px/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  h2 {
+    font: 600 12.5px/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+    margin: 56px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 14px; }
+  .item { margin: 0 0 26px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .head strong { font-weight: 600; }
+  .when { color: var(--muted); font: 14px/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; white-space: nowrap; }
+  .role { color: var(--muted); font-style: italic; margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 0 0 6px; }
+  footer { margin-top: 64px; color: var(--muted); font: 13px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Xinyu (Michael) Hu</h1>
+    <p class="tagline">Robot learning for long-horizon, contact-rich manipulation</p>
+    <nav>
+      <a href="Xinyu_Hu_CV.pdf">CV</a>
+      <a href="mailto:huxinyu1997@gmail.com">huxinyu1997@gmail.com</a>
+      <a href="https://www.linkedin.com/in/michael-xinyu-hu-69017b127/">LinkedIn</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I am a master's student in Artificial Intelligence Engineering at Carnegie Mellon University, working in the Intelligent Control Lab at the Robotics Institute with Prof. Changliu Liu.</p>
+    <p>Before CMU I spent six and a half years as a software and machine learning engineer at Google and Meta, building experimentation infrastructure, large-scale data systems and ads retrieval. I moved to robotics because the hard open problems are now in the physical world.</p>
+    <p>My research asks two questions: how should a robot plan and sequence a long-horizon task such as multi-step assembly, and how can it reliably solve the contact-rich steps inside it, for example with tactile and force representations learned in simulation and transferred to real robots.</p>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+
+    <div class="item">
+      <div class="head"><strong>Intelligent Control Lab, CMU Robotics Institute</strong><span class="when">Mar 2026 – present</span></div>
+      <p class="role">Graduate Researcher · Advisor: Prof. Changliu Liu</p>
+      <ul>
+        <li>Leading a multi-embodiment benchmark for long-horizon, contact-rich assembly (first author; manuscript in preparation): agentic simulation environments, expert data collection, policy training and evaluation with physics-verified connection checking.</li>
+        <li>Fine-tuned and benchmarked a broad set of VLA and world-action models on multi-step assembly and analyzed where they fail at tight-tolerance contact steps.</li>
+        <li>Built a real-robot assembly system on a Dexmate Vega humanoid using RGB pose estimation, camera calibration and inverse-kinematics control.</li>
+        <li>Built a multi-embodiment humanoid data generation pipeline in Isaac Sim and Isaac Lab.</li>
+        <li>Co-organized the RoCo Challenge at IROS 2026, designing and debugging the hardware integration for the competition robots.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="head"><strong>NeuLab, CMU Language Technologies Institute</strong><span class="when">Sept 2025 – Dec 2025</span></div>
+      <p class="role">Graduate Researcher · with Zhiruo Wang, Profs. Daniel Fried and Graham Neubig</p>
+      <ul>
+        <li>Benchmarked agent and harness combinations on day-to-day human work tasks across 10+ benchmarks, measuring success rate, latency and cost.</li>
+        <li>Built a macOS app that records fine-grained computer-use behavior on long-horizon tasks to construct human baselines.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DEMOS: add a section here once videos are ready, e.g.
+  <section>
+    <h2>Demos</h2>
+    <video controls preload="metadata" style="width:100%;border-radius:6px" src="demo.mp4"></video>
+  </section>
+  -->
+
+  <section>
+    <h2>Industry</h2>
+    <div class="item">
+      <div class="head"><strong>Meta</strong> <span class="when">Sept 2024 – Aug 2025</span></div>
+      <p class="role">Senior Machine Learning Engineer, Instagram Ads Retrieval</p>
+      <p>Embedding-based multi-hop retrieval for ad candidate generation, and efficiency work on the ads serving path.</p>
+    </div>
+    <div class="item">
+      <div class="head"><strong>Google</strong> <span class="when">Sept 2018 – Mar 2024</span></div>
+      <p class="role">Senior Software Engineer, Play · Search · Fi</p>
+      <p>Real-time experiment targeting and a counterfactual experiment framework for Google Play; a TB-scale logging-policy enforcement framework for Search; ML signals and data services for carrier switching on Google Fi.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="head"><strong>Carnegie Mellon University</strong><span class="when">2025 – 2026</span></div>
+      <p class="role">M.S. in Artificial Intelligence Engineering, Electrical and Computer Engineering</p>
+    </div>
+    <div class="item">
+      <div class="head"><strong>University of Michigan, Ann Arbor</strong><span class="when">2016 – 2018</span></div>
+      <p class="role">B.S. in Computer Science and Engineering</p>
+    </div>
+    <div class="item">
+      <div class="head"><strong>Shanghai Jiao Tong University</strong><span class="when">2014 – 2018</span></div>
+      <p class="role">B.S. in Electrical and Computer Engineering, UM-SJTU Joint Institute (dual degree)</p>
+    </div>
+  </section>
+
+  <footer>Pittsburgh, PA · Last updated December 2026</footer>
+</main>
+</body>
+</html>
